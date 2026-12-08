@@ -16,6 +16,7 @@
   --butter-deep: #6B4E00;
   --lilac: #E7DCFF;
   --lilac-deep: #3E2A7E;
+  --hot: #FF0C64; /* the ink of Fish's handwritten sign-off: the one loud colour, kept for the button */
   --hair: rgba(27, 27, 31, 0.1);
 
   /* Type */
@@ -59,12 +60,12 @@
 .navCta {
   display: inline-flex; align-items: center;
   padding: 11px 20px; border-radius: 999px;
-  border: 2px solid var(--ink); color: var(--ink);
-  font-family: var(--f-display); font-weight: 600; font-size: 15px;
+  border: 2px solid var(--ink); background: var(--hot); color: var(--white) !important;
+  font-family: var(--f-display); font-weight: 700; font-size: 15px;
   text-decoration: none; white-space: nowrap;
-  transition: background 0.2s ease, color 0.2s ease;
+  transition: background 0.2s ease;
 }
-.navCta:hover { background: var(--ink); color: var(--white) !important; }
+.navCta:hover { background: var(--ink); }
 
 /* Shared type */
 .h2 {
@@ -102,15 +103,47 @@
 }
 .heroCopy { grid-area: copy; align-self: start; min-width: 0; }
 .sub { font-size: var(--fs-lead); line-height: 1.5; margin: 0 0 28px; max-width: 30em; }
+/* The "I'm interested" button: hot pink with a hard ink shadow, a soft ring
+   that keeps rippling out, and a little wiggle every few seconds. Only
+   transform and opacity animate. Stops on hover and for reduced motion. */
 .cta, .submit {
+  position: relative; isolation: isolate;
   display: inline-flex; align-items: center; justify-content: center;
-  padding: 18px 32px; border-radius: 999px; border: 0; cursor: pointer;
-  background: var(--ink); color: var(--white) !important;
-  font-family: var(--f-display); font-weight: 600; font-size: 19px; letter-spacing: -0.01em;
+  padding: 18px 32px; border-radius: 999px; border: 2px solid var(--ink); cursor: pointer;
+  background: var(--hot); color: var(--white) !important;
+  box-shadow: 4px 4px 0 var(--ink);
+  font-family: var(--f-display); font-weight: 700; font-size: 19px; letter-spacing: -0.01em;
   text-decoration: none; white-space: nowrap;
-  transition: transform 0.2s ease;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  animation: fdWiggle 4.2s ease-in-out 1.2s infinite;
 }
-.cta:hover, .submit:hover { transform: translateY(-2px) rotate(-1deg); }
+.cta::after, .submit::after {
+  content: ""; position: absolute; inset: -2px; z-index: -1; border-radius: inherit;
+  border: 3px solid var(--hot); opacity: 0; pointer-events: none;
+  animation: fdRipple 2.1s ease-out infinite;
+}
+.cta:hover, .submit:hover { animation: none; transform: translate(-2px, -2px) rotate(-1deg); box-shadow: 6px 6px 0 var(--ink); }
+.cta:active, .submit:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 var(--ink); }
+.submit:disabled { animation: none; opacity: 0.7; cursor: default; }
+.submit:disabled::after { animation: none; }
+@keyframes fdWiggle {
+  0%, 76%, 100% { transform: none; }
+  80% { transform: rotate(-3deg) scale(1.05); }
+  84% { transform: rotate(3deg) scale(1.05); }
+  88% { transform: rotate(-2deg) scale(1.03); }
+  92% { transform: rotate(1deg) scale(1.01); }
+}
+@keyframes fdRipple {
+  0% { opacity: 0.55; transform: scale(1, 1); }
+  100% { opacity: 0; transform: scale(1.12, 1.45); }
+}
+@keyframes fdRippleWide {
+  0% { opacity: 0.55; transform: scale(1, 1); }
+  100% { opacity: 0; transform: scale(1.03, 1.4); }
+}
+/* Bold lines and italic asides for skim readers (Fish, 8 Dec 2026) */
+.page strong { font-weight: 700; }
+.page em { font-style: italic; }
 .ctaNote { margin: 14px 0 0; font-size: var(--fs-small); color: rgba(27, 27, 31, 0.66); }
 
 .panel {
@@ -201,10 +234,7 @@
 .letter { max-width: 36em; min-width: 0; }
 .letter p { margin: 0 0 18px; }
 .sign { margin-top: 28px !important; display: flex; flex-direction: column; gap: 4px; }
-.signName {
-  font-family: var(--f-hand); font-weight: 600; font-size: 64px; line-height: 0.8;
-  color: var(--pink-deep); transform: rotate(-5deg); transform-origin: left center; display: inline-block;
-}
+.signImg { display: block; width: 190px; height: auto; margin: 0 0 2px -12px; transform: rotate(-3deg); transform-origin: left center; }
 .signRole { font-size: var(--fs-small); color: rgba(27, 27, 31, 0.66); }
 
 .ticket {
@@ -309,14 +339,7 @@
   display: flex; flex-wrap: nowrap; align-items: center; gap: 10px 22px; margin: 0;
   font-family: var(--f-display); font-weight: 600; font-size: clamp(24px, 2.6vw, 34px); letter-spacing: -0.02em;
 }
-.badge {
-  display: inline-flex; align-items: center; justify-content: center; flex: none;
-  width: 184px; height: 184px; border-radius: 50%;
-  background: var(--pink); color: var(--pink-deep);
-  transform: rotate(-12deg); text-align: center;
-  outline: 2px dashed rgba(140, 21, 70, 0.45); outline-offset: -11px;
-}
-.badge span { font-weight: 700; font-size: 36px; line-height: 0.95; letter-spacing: -0.03em; padding: 0 18px; }
+.stamp { display: block; flex: none; width: 200px; height: auto; transform: rotate(-8deg); margin: -12px -4px; }
 
 .unknown {
   margin-top: clamp(20px, 3vw, 32px);
@@ -412,13 +435,14 @@
   .row { grid-template-columns: 5.6em minmax(0, 1fr); }
   .row dd { font-size: 17px; }
   .policy { flex-wrap: wrap; }
-  .badge { width: 150px; height: 150px; }
-  .badge span { font-size: 29px; }
+  .stamp { width: 160px; margin: -6px 0; }
   .submit { width: 100%; }
+  .submit::after { animation-name: fdRippleWide; }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .ringToggle { display: none; }
-  .cta, .submit, .navCta { transition: none; }
+  .cta, .submit, .navCta { transition: none; animation: none; }
+  .cta::after, .submit::after { animation: none; }
   .cta:hover, .submit:hover { transform: none; }
 }
