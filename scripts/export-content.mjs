@@ -17,7 +17,7 @@ const BASE = process.argv[2] ?? "http://localhost:3111";
 const OUT = process.argv[3];
 
 const PAGES = [
-  ["terminal", "/next?instant", "The terminal front door"],
+  ["terminal", "/?instant", "The terminal front door"],
   ["track-record", "/track-record", "Due diligence path"],
   ["marketing-leadership", "/marketing-leadership", "Retainer path"],
   ["speaking", "/speaking", "Speaking path"],

@@ -55,7 +55,7 @@ for (const opt of OPTIONS) {
   console.log(`\n[${opt.n}] ${opt.slug}`);
 
   // Boot settled, so the menu is on screen without waiting out the type-on.
-  await page.goto(`${BASE}/next?instant`, { waitUntil: "networkidle" });
+  await page.goto(`${BASE}/?instant`, { waitUntil: "networkidle" });
   hosts.add(new URL(page.url()).host);
 
   await page.locator(`a[href="/${opt.slug}"]`).first().click();

@@ -28,7 +28,7 @@ function prefersReduced() {
   return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 }
 
-/* Verification affordance, /next?instant: every phase renders settled, with no
+/* Verification affordance, /?instant: every phase renders settled, with no
  * type-on to wait out. Automated browsers throttle setTimeout to roughly one
  * tick a second in a background tab, which stretched the seven second boot past
  * three minutes and made the menu impossible to screenshot or put in front of a

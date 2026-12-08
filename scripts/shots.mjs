@@ -65,7 +65,7 @@ const VIEWPORTS = [
  * zero-scroll rule, so it is the only one where vertical overflow is a defect.
  */
 const PAGES = [
-  { slug: "next", url: "/next?instant", fullPage: false, noScroll: true },
+  { slug: "next", url: "/?instant", fullPage: false, noScroll: true },
   /*
    * The name step, reached the way a visitor reaches it. Captured separately
    * because it is the state with the input in it, so it is where the mobile
@@ -74,7 +74,7 @@ const PAGES = [
    */
   {
     slug: "next-name",
-    url: "/next?instant",
+    url: "/?instant",
     fullPage: false,
     noScroll: true,
     act: async (page) => {
