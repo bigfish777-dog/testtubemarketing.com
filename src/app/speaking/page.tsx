@@ -4,7 +4,7 @@ import { Arrival } from "@/components/arrival";
 import { SiteFooter } from "@/components/site-footer";
 import { CONTACT_LABEL, whatsappHref } from "@/content/contact";
 import { FOUNDERS } from "@/content/founders";
-import { Intro, RoomsLine, CtaLine } from "./intro";
+import { Intro, CtaLine } from "./intro";
 
 /*
  * /speaking - "I want you to speak at my event".
@@ -89,44 +89,11 @@ export default function Page() {
           </div>
         </section>
 
-        {/* ---------- stages ---------- */}
         {/*
-         * DELIBERATELY EMPTY. The logo marquee on the old homepage is a CLIENT
-         * list (LexisNexis, Keap, Young Driver, Millbank Property and so on),
-         * not a list of stages either founder has spoken from. Dressing those
-         * marks up as speaking credits would be inventing a credential.
-         *
-         * The only stage fact verifiable from what is in this repo is the ECA
-         * event in the photograph above. Fish supplies the real list, or this
-         * section comes out before launch. Never populate it by guessing.
+         * The rooms / stage list section was CUT by Fish 2026-12-08 for launch
+         * (no verified list beyond ECA). Recover it from git (commit 480edda)
+         * if he supplies real stages later. Never populate it by guessing.
          */}
-        <section className={styles.band} aria-labelledby="stages-h">
-          <div className={styles.container}>
-            <p className={styles.sys}>
-              <span>// rooms</span>
-            </p>
-            <h2 className={styles.h2} id="stages-h">
-              Where we&apos;ve stood.
-            </h2>
-            <RoomsLine />
-            <ul className={styles.stageList}>
-              <li className={styles.stageRow}>
-                <span className={styles.stageIdx}>[01]</span>
-                <span className={styles.stageName}>
-                  The Education &amp; Coaching Academy, Belfast
-                </span>
-                <span className={styles.stageIdx}>verified</span>
-              </li>
-              <li className={styles.stageRow}>
-                <span className={styles.stageIdx}>[..]</span>
-                <span className={styles.stageName}>
-                  Awaiting Fish&apos;s real list. Nothing invented here.
-                </span>
-                <span className={styles.stageIdx}>draft</span>
-              </li>
-            </ul>
-          </div>
-        </section>
 
         {/* ---------- who actually turns up ---------- */}
         {/*

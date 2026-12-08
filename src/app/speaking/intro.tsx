@@ -112,23 +112,6 @@ export function Intro() {
 }
 
 /*
- * Second drop. Sits above the stage list so the company name lands again a
- * screen further down without the page feeling like a mail merge.
- */
-export function RoomsLine() {
-  const visitor = useVisitor();
-  const shape = visitor.ready ? shapeOf(visitor) : "neither";
-
-  // DRAFT COPY - Claude's placeholder, not Fish's.
-  const line =
-    shape === "both" || shape === "company"
-      ? `Rooms we've stood in before ${visitor.company} came calling.`
-      : "Rooms we've stood in before you came calling.";
-
-  return <p className={styles.dropLine}>{line}</p>;
-}
-
-/*
  * Third drop, on the closing ask. Uses the first name if we have one, because
  * a direct address is what a close wants.
  */
