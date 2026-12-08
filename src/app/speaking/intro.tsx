@@ -39,9 +39,14 @@ export function Intro() {
         </p>
         <p>
           And look, {name}, we might not have the same Geordie appeal as the
-          famed presenter duo. But we&apos;d hazard a bet we know more about
-          marketing - plus neither of us have been arrested for drink-driving
-          after crashing our car.
+          famed presenter duo. <strong className={styles.punch}>
+          But we&apos;d hazard a bet we know more about marketing -{" "}
+          <em>
+            plus neither of us have been arrested for drink-driving after
+            crashing our car
+          </em>
+          .
+        </strong>
         </p>
       </div>
     );
@@ -60,9 +65,14 @@ export function Intro() {
         </p>
         <p>
           And look, we might not have the same Geordie appeal as the famed
-          presenter duo. But we&apos;d hazard a bet we know more about marketing
-          - plus neither of us have been arrested for drink-driving after
-          crashing our car.
+          presenter duo. <strong className={styles.punch}>
+          But we&apos;d hazard a bet we know more about marketing -{" "}
+          <em>
+            plus neither of us have been arrested for drink-driving after
+            crashing our car
+          </em>
+          .
+        </strong>
         </p>
       </div>
     );
@@ -81,9 +91,14 @@ export function Intro() {
         </p>
         <p>
           And look, {name}, we might not have the same Geordie appeal as the
-          famed presenter duo. But we&apos;d hazard a bet we know more about
-          marketing - plus neither of us have been arrested for drink-driving
-          after crashing our car.
+          famed presenter duo. <strong className={styles.punch}>
+          But we&apos;d hazard a bet we know more about marketing -{" "}
+          <em>
+            plus neither of us have been arrested for drink-driving after
+            crashing our car
+          </em>
+          .
+        </strong>
         </p>
       </div>
     );
@@ -103,9 +118,14 @@ export function Intro() {
       </p>
       <p>
         And look, whoever you are, we might not have the same Geordie appeal as
-        the famed presenter duo. But we&apos;d hazard a bet we know more about
-        marketing - plus neither of us have been arrested for drink-driving
-        after crashing our car.
+        the famed presenter duo. <strong className={styles.punch}>
+          But we&apos;d hazard a bet we know more about marketing -{" "}
+          <em>
+            plus neither of us have been arrested for drink-driving after
+            crashing our car
+          </em>
+          .
+        </strong>
       </p>
     </div>
   );

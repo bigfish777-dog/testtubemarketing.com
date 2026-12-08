@@ -24,7 +24,7 @@ import { Intro, CtaLine } from "./intro";
 export const metadata: Metadata = {
   title: "Speaking - Test Tube Marketing",
   description:
-    "Big rooms, a few different countries, other people's events. If you want one of us at yours, that starts at £15,000 plus expenses.",
+    "We're often invited to speak at events, both in the UK and abroad, and share what's working right now in the world of marketing and AI.",
   // Stays out of the index until Fish's real copy lands.
   robots: { index: false, follow: false },
 };
@@ -35,14 +35,15 @@ export default function Page() {
       <Arrival />
 
       {/* ---------- hero ---------- */}
-      <header className={styles.hero}>
+      <header className={`${styles.hero} ${styles.heroFlush}`}>
         <div className={`${styles.container} ${styles.heroInner}`}>
           <p className={styles.sys}>
             <span>// from the stage</span>
           </p>
 
+          {/* Fish's headline, verbatim, 2026-12-08. */}
           <h1 className={`${styles.display} ${styles.heroHead}`}>
-            We&apos;re more often on someone else&apos;s stage.
+            Book us to speak to your next event (we rarely get any complaints)
           </h1>
 
           {/* Fish's copy, personalised. See intro.tsx for provenance. */}
@@ -61,31 +62,47 @@ export default function Page() {
       </header>
 
       <main>
-        {/* ---------- the ask ---------- */}
+        {/* ---------- how it works ---------- */}
         {/*
-         * Fish's paragraph, verbatim from a6d4dd2. The fifteen grand is the
-         * whole point of the section: it anchors the retainer as the sane
-         * option, which is the job this content was written to do.
+         * Fish's copy, verbatim, 2026-12-08 (label "how it works" replaced
+         * "what it costs"). "Othertimes" is his spelling; do not correct it
+         * without his say. "click here" goes to the retainer page.
          */}
         <section className={styles.band} aria-labelledby="ask-h">
           <div className={styles.container}>
             <p className={styles.sys}>
-              <span>// what it costs</span>
+              <span>// how it works</span>
             </p>
             <h2 className={styles.srOnly} id="ask-h">
               Booking us to speak
             </h2>
-            <p className={styles.ask}>
-              Big rooms, a few different countries, other people&apos;s events.
-              If you want one of us at yours, that starts at{" "}
-              <strong className={styles.figure}>&pound;15,000</strong>
-              {" plus expenses. "}
-              Most people don&apos;t come to us that way though. They
-              come because they saw us do it, or because someone who did told
-              them to. Put that same thinking to work inside your business and
-              you&apos;re into retainer territory, which is a good deal less
-              than fifteen grand for a morning.
-            </p>
+            <div className={styles.askBody}>
+              <p className={styles.ask}>
+                We&apos;re often invited to speak at events, both in the UK and
+                abroad, and share what&apos;s working right now in the world of
+                marketing and AI.
+              </p>
+              <p className={styles.ask}>
+                Sometimes they&apos;re small stages or workshops for a team.
+                Othertimes, it&apos;s in front of 500+ entrepreneurs looking to
+                grow their businesses.
+              </p>
+              <p className={styles.ask}>
+                We love doing both. And we&apos;re always open to having a chat
+                about speaking at your event, especially if it&apos;s somewhere
+                we feel we can add huge amounts of value.
+              </p>
+              <p className={styles.ask}>
+                We never sell from the stage and our fee starts from{" "}
+                <strong className={styles.figure}>&pound;12k</strong>{" "}
+                plus expenses. If you&apos;d rather explore having us on retainer in
+                your business,{" "}
+                <a className={styles.inlineLink} href="/marketing-leadership">
+                  click here
+                </a>{" "}
+                to find out how that works.
+              </p>
+            </div>
           </div>
         </section>
 
@@ -152,7 +169,7 @@ export default function Page() {
                 <span aria-hidden="true">&gt;</span> {CONTACT_LABEL}
               </a>
               <p className={styles.ctaNote}>
-                // from &pound;15,000 plus expenses
+                // from &pound;12k plus expenses
               </p>
             </div>
           </div>

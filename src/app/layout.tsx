@@ -32,6 +32,10 @@ const body = localFont({
   src: [
     { path: "../fonts/EinerGrotesk-Regular.woff2", weight: "400 500", style: "normal" },
     { path: "../fonts/EinerGrotesk-Bold.woff2", weight: "700", style: "normal" },
+    // Fish's italic emphasis inside a bold line on /speaking, 2026-12-08.
+    // From his licensed Einer Grotesk pack; font-synthesis is off, so without
+    // a real italic face the italics would silently not render.
+    { path: "../fonts/EinerGrotesk-BoldItalic.woff2", weight: "700", style: "italic" },
   ],
   variable: "--font-body",
 });

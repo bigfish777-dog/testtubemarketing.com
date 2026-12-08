@@ -317,6 +317,35 @@
   white-space: nowrap;
 }
 
+/* Fish's four-paragraph "how it works" copy, 2026-12-08. */
+.askBody .ask + .ask {
+  margin-top: 1em;
+}
+
+.inlineLink {
+  color: var(--phosphor-ink);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+.inlineLink:hover,
+.inlineLink:focus-visible {
+  text-decoration-thickness: 2px;
+}
+
+/* Fish's bold punchline in the /speaking intro: full-strength paper on the
+   night band so the bold reads as emphasis, not just heavier grey. */
+.punch {
+  font-weight: 700;
+  color: var(--paper);
+}
+
+/* The hero ends in a full-bleed photo on /speaking. Without this the hero's
+   bottom padding showed as a dark strip under the photo (Fish, 2026-12-08). */
+.heroFlush {
+  padding-bottom: 0;
+}
+
 /* ---------- stages ---------- */
 
 .stageList {
