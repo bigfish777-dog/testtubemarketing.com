@@ -39,8 +39,11 @@ export const FOUNDERS: readonly Founder[] = [
     key: "fish",
     name: "Nick “Fish” Fisher",
     role: "Co-founder / Chief Experimenter",
-    photo: "/assets/founders/nick-fisher-award.jpg",
-    alt: "Nick Fisher, co-founder of Test Tube Marketing, smiling in an olive shirt and holding a Midlands StartUp Awards certificate reading Winner 2026, Marketing and Advertising StartUp of the Year",
+    /* Fish 2026-12-08: the award portrait is "awful", swap it. His pick: ECA
+     * Sep 2025 P7406265, cropped waist-up to match Adam's photo from the same
+     * shoot. The award portrait file stays in the repo, unused. */
+    photo: "/assets/founders/nick-fisher-eca-stage.jpg",
+    alt: "Nick Fisher, co-founder of Test Tube Marketing, speaking on stage with a microphone, in a Test Tube Marketing t-shirt",
     width: 1200,
     height: 1500,
     /*
