@@ -1,10 +1,8 @@
 /*
- * DRAFT COPY - every string here is Claude's placeholder, not Fish's.
- * Fish owns all marketing copy. These exist only so the terminal can be judged
- * at real length and real line count. Replace wholesale, then re-baseline the
- * copy guard.
- *
- * Nothing in this file ships.
+ * APPROVED BY FISH, 2026-12-08: "Terminal wording is fine." Every string here
+ * was Claude's draft and now ships as written. From here on treat it as Fish's
+ * copy: no edits without his say. (The export name DRAFT is kept only to avoid
+ * churn in terminal.tsx.)
  */
 
 export const DRAFT = {
