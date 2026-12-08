@@ -54,7 +54,7 @@ export const how = {
     {
       when: "In the evening",
       title: "Dinner, and a bed for the night",
-      text: "We all eat together. Most people will stay over, so nobody's racing home straight after.",
+      text: "We all eat together, then stay over and head home the next morning. Rooms are paid for separately. If you'd rather arrive the night before as well, you're welcome to, at your own cost.",
     },
     {
       when: "Afterwards",
