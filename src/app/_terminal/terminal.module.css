@@ -430,10 +430,37 @@
 }
 
 
+.statusRight {
+  display: flex;
+  align-items: center;
+  gap: 1.2em;
+  white-space: nowrap;
+}
+
+/* Phones: the links drop to their own line under the hint rather than
+   disappearing, so WhatsApp and Privacy are reachable at every width. The
+   clock stamp is the only thing that goes. */
 @media (max-width: 680px) {
   .topbarRight,
-  .statusRight {
+  .statusStamp {
     display: none;
+  }
+  .statusbar {
+    flex-wrap: wrap;
+    row-gap: 0.6rem;
+  }
+  .statusRight {
+    width: 100%;
+  }
+  /* 44px tap target, so the rule moves from the box edge to the text. */
+  .statusLink {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    border-bottom: none;
+    text-decoration: underline;
+    text-decoration-color: var(--edge);
+    text-underline-offset: 5px;
   }
 }
 

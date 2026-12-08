@@ -333,7 +333,13 @@ export default function Terminal() {
           <a className={styles.statusLink} href={whatsappHref("the terminal")}>
             {DRAFT.footRight}
           </a>
-          {stamp ? `  ${stamp}` : ""}
+          {/* Privacy link: Fish 2026-12-08, the homepage had none. */}
+          <a className={styles.statusLink} href="/privacy">
+            Privacy
+          </a>
+          <span className={styles.statusStamp}>
+            {stamp ? `  ${stamp}` : ""}
+          </span>
         </span>
       </div>
     </main>
