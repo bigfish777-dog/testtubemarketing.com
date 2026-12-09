@@ -322,6 +322,10 @@
   margin-top: 1em;
 }
 
+.askBold {
+  font-weight: 700;
+}
+
 .inlineLink {
   color: var(--phosphor-ink);
   text-decoration: underline;

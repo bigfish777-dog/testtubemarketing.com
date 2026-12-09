@@ -87,10 +87,13 @@ export default function Page() {
                 Othertimes, it&apos;s in front of 500+ entrepreneurs looking to
                 grow their businesses.
               </p>
+              {/* Bold at Fish's request, 2026-12-09. */}
               <p className={styles.ask}>
-                We love doing both. And we&apos;re always open to having a chat
-                about speaking at your event, especially if it&apos;s somewhere
-                we feel we can add huge amounts of value.
+                <strong className={styles.askBold}>
+                  We love doing both. And we&apos;re always open to having a
+                  chat about speaking at your event, especially if it&apos;s
+                  somewhere we feel we can add huge amounts of value.
+                </strong>
               </p>
               <p className={styles.ask}>
                 We never sell from the stage and our fee starts from{" "}
