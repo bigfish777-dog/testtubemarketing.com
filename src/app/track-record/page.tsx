@@ -101,7 +101,7 @@ export default function Page() {
             </ol>
 
             {/*
-              DRAFT COPY - Claude's wording of Fish's instruction 2026-08-31,
+              Claude's wording of Fish's instruction 2026-08-31, APPROVED BY FISH 2026-12-09 ("Ship them as they are"); treat as his copy now.
               not his prose. He asked for an offer to introduce the visitor to
               anyone on the list, plus the point that they are welcome to go
               round us and ask them directly. That second half is the part that
@@ -236,7 +236,7 @@ export default function Page() {
                 <span aria-hidden="true">&gt;</span> {CONTACT_LABEL}
               </a>
               {/*
-                DRAFT - Claude's, not Fish's. It used to read "// no pitch, no
+                Claude's wording, APPROVED BY FISH 2026-12-09 ("Ship them as they are"); treat as his copy now. It used to read "// no pitch, no
                 pressure", which worked while the lead above it said "Forty
                 minutes, no pitch, no pressure". Dropping the forty minutes,
                 since there is no call to book, left the two saying the same six

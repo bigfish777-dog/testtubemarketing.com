@@ -9,8 +9,7 @@ import styles from "@/styles/path.module.css";
  * COPY PROVENANCE. The "both" variant is FISH'S OWN COPY, supplied 2026-08-28,
  * verbatim. The other three are minimal derivations of it: same jokes, same
  * rhythm, the fewest words changed that still make sense when we are missing a
- * name, a company, or both. They are Claude's wording and Fish should overwrite
- * them.
+ * name, a company, or both. They are Claude's wording, APPROVED BY FISH 2026-12-09 ("Ship them as they are"); treat as his copy now.
  *
  * Every variant keeps the Ant & Dec beat, because that gag is the reason the
  * paragraph works. The no-name variant has to be a joke in its own right, per

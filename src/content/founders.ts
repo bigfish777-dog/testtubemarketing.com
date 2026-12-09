@@ -12,7 +12,8 @@
  *     it. It replaced an earlier version that named Expert Empires and Elite
  *     Closing Academy; those names are deliberately gone.
  *   - Fish's bio is part his, part Claude's. The additions of 2026-09-01 (the
- *     client range, the inventor/technical sentence) are CLAUDE'S DRAFT,
+ *     client range, the inventor/technical sentence) were Claude's draft, APPROVED BY FISH 2026-12-09 ("Ship them as they are"); treat as his copy now.
+ *    
  *     written from Fish's instruction, and he overwrites them.
  *   - "Two girls" for Fish and "two boys" for Adam are both his corrections.
  *
@@ -55,7 +56,7 @@ export const FOUNDERS: readonly Founder[] = [
      * cut to roughly Adam's length, since two founders presented side by side
      * at unequal length reads as a pecking order.
      *
-     * Still CLAUDE'S DRAFT of Fish's material. He overwrites.
+     * Claude's wording of Fish's material, APPROVED BY FISH 2026-12-09 ("Ship them as they are"); treat as his copy now.
      */
     bio:
       "Fish is a marketer by accident. He dropped out of uni, fell into the " +

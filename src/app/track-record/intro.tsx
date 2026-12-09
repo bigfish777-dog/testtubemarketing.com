@@ -18,7 +18,8 @@ const statementCount =
   NUMBER_WORDS[TESTIMONIALS.length] ?? String(TESTIMONIALS.length);
 
 /*
- * DRAFT COPY throughout. Claude's wording, written to Fish's register from the
+ * Claude's wording throughout, APPROVED BY FISH 2026-12-09 ("Ship them as they are"); treat as his copy now.
+ * Written to Fish's register from the
  * /speaking opener he supplied 2026-08-28: name and company doing comedic work
  * inside the prose, self-deprecating, British, never a mail merge.
  *
