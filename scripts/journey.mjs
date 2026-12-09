@@ -29,7 +29,7 @@ const CO = "Test Tube Marketing";
 
 const OPTIONS = [
   { slug: "track-record", n: 1 },
-  { slug: "marketing-leadership", n: 2 },
+  { slug: "work-with-us", n: 2 },
   { slug: "speaking", n: 3 },
 ];
 

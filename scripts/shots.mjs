@@ -85,7 +85,7 @@ const PAGES = [
     },
   },
   { slug: "track-record", url: "/track-record", fullPage: true },
-  { slug: "marketing-leadership", url: "/marketing-leadership", fullPage: true },
+  { slug: "work-with-us", url: "/work-with-us", fullPage: true },
   { slug: "speaking", url: "/speaking", fullPage: true },
 ];
 

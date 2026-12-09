@@ -105,7 +105,7 @@ export default function Page() {
                 <strong className={styles.figure}>&pound;12k</strong>{" "}
                 plus expenses. If you&apos;d rather explore having us on retainer in
                 your business,{" "}
-                <a className={styles.inlineLink} href="/marketing-leadership">
+                <a className={styles.inlineLink} href="/work-with-us">
                   click here
                 </a>{" "}
                 to find out how that works.

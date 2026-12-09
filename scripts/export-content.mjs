@@ -19,7 +19,7 @@ const OUT = process.argv[3];
 const PAGES = [
   ["terminal", "/?instant", "The terminal front door"],
   ["track-record", "/track-record", "Due diligence path"],
-  ["marketing-leadership", "/marketing-leadership", "Retainer path"],
+  ["work-with-us", "/work-with-us", "Work with us"],
   ["speaking", "/speaking", "Speaking path"],
   ["ai-ladder", "/ai-ladder", "The AI Leverage Ladder lead magnet"],
   ["homepage-old", "/", "The current live homepage (old design)"],

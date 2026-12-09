@@ -20,7 +20,7 @@ export const DRAFT = {
       label: "I want to check you two are legit",
     },
     {
-      slug: "marketing-leadership",
+      slug: "work-with-us",
       label: "I'm after someone to run my marketing",
     },
     {
