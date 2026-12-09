@@ -36,6 +36,9 @@ const body = localFont({
     // From his licensed Einer Grotesk pack; font-synthesis is off, so without
     // a real italic face the italics would silently not render.
     { path: "../fonts/EinerGrotesk-BoldItalic.woff2", weight: "700", style: "italic" },
+    // The italic subhead under the /speaking H1 (Fish, 2026-12-09). Horas,
+    // the display face, has no italic, so the subhead is set in Einer.
+    { path: "../fonts/EinerGrotesk-Italic.woff2", weight: "400 500", style: "italic" },
   ],
   variable: "--font-body",
 });

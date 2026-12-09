@@ -326,6 +326,21 @@
   font-weight: 700;
 }
 
+/* The bracketed line under the /speaking H1, set as an italic subhead (Fish,
+   2026-12-09). Einer Grotesk, because Horas has no italic and synthesis is
+   off. */
+.heroSub {
+  display: block;
+  margin-top: 0.55em;
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(20px, 2.5vw, 32px);
+  line-height: 1.25;
+  letter-spacing: 0;
+  color: rgba(247, 243, 236, 0.82);
+}
+
 .inlineLink {
   color: var(--phosphor-ink);
   text-decoration: underline;

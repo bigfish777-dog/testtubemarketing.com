@@ -41,9 +41,12 @@ export default function Page() {
             <span>// from the stage</span>
           </p>
 
-          {/* Fish's headline, verbatim, 2026-12-08. */}
+          {/* Fish's headline, verbatim, 2026-12-08. The bracket is a smaller
+              italic subhead (Fish, 2026-12-09), kept inside the h1 so the
+              heading still reads as one line to search and screen readers. */}
           <h1 className={`${styles.display} ${styles.heroHead}`}>
-            Book us to speak to your next event (we rarely get any complaints)
+            Book us to speak to your next event{" "}
+            <span className={styles.heroSub}>(we rarely get any complaints)</span>
           </h1>
 
           {/* Fish's copy, personalised. See intro.tsx for provenance. */}
