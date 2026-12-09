@@ -139,7 +139,7 @@ export function CtaLine() {
   const visitor = useVisitor();
   const shape = visitor.ready ? shapeOf(visitor) : "neither";
 
-  // DRAFT COPY - Claude's placeholder, not Fish's.
+  // Claude's wording, approved by Fish 2026-12-09 ("Ship them as they are").
   if (shape === "both" || shape === "name") {
     return (
       <p className={styles.lead}>

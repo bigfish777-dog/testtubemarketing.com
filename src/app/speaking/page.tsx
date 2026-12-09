@@ -16,7 +16,9 @@ import { Intro, CtaLine } from "./intro";
  * COPY PROVENANCE, because this matters more than the design:
  *   - The stage paragraph and both founder bios are FISH'S OWN WORDS, carried
  *     verbatim from a6d4dd2. Do not edit, tighten or "improve" them.
- *   - Everything marked DRAFT below is Claude's placeholder and does not ship.
+ *   - "Both of us are in every room.", "Tell us about the room." and the
+ *     CtaLine were Claude's wording, APPROVED BY FISH 2026-12-09 ("Ship them
+ *     as they are"). Treat them as his copy now.
  *   - The stage list is DELIBERATELY UNPOPULATED. See the note above it.
  */
 
@@ -165,7 +167,7 @@ export default function Page() {
             <p className={styles.sys}>
               <span>// next</span>
             </p>
-            {/* DRAFT COPY - Claude's placeholder, not Fish's. */}
+            {/* Claude's wording, approved by Fish 2026-12-09. */}
             <h2 className={`${styles.h2} ${styles.ctaHead}`} id="cta-h">
               Tell us about the room.
             </h2>
