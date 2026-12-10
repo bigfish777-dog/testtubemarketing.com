@@ -17,8 +17,9 @@ import { WaitlistForm } from "./waitlist-form";
  * people on the list. The old address redirects here (next.config.ts).
  *
  * COPY PROVENANCE:
- *   - H1: Fish's pick, 2026-12-09, from options built on his "Test Tube
- *     Wrapped" broadcast ("no silver bullet campaign. No clever AI strategy").
+ *   - H1 and the hero intro (intro.tsx): FISH'S COPY, verbatim, his amends
+ *     sent 2026-12-10. They replaced the 2026-12-09 pick ("No silver bullet.
+ *     No clever AI strategy...") and Claude's draft intro.
  *   - Waitlist paragraphs: Fish's own words from that broadcast, adapted only
  *     to sit on a page (dates made absolute, "drop me a reply" became the form).
  *   - "Busy quarter, bigger invoice..." is carried from his earlier copy.
@@ -30,7 +31,7 @@ import { WaitlistForm } from "./waitlist-form";
 export const metadata: Metadata = {
   title: "Work with us - Test Tube Marketing",
   description:
-    "No silver bullet. No clever AI strategy. Just your marketing, run properly, every month.",
+    "No silver bullets. No big promises that never get met. Just your marketing taken care of you, and clear communication so you always know what's happening.",
   // Out of the index until launch, same as the other path pages.
   robots: { index: false, follow: false },
 };
@@ -44,8 +45,9 @@ export default function Page() {
       <header className={`${styles.hero} ${styles.heroFlush}`}>
         <div className={`${styles.container} ${styles.heroInner}`}>
           <h1 className={`${styles.display} ${styles.heroHead} ${styles.heroLong}`}>
-            No silver bullet. No clever AI strategy. Just your marketing, run
-            properly, every month.
+            No silver bullets. No big promises that never get met. Just your
+            marketing taken care of you, and clear communication so you always
+            know what&apos;s happening.
           </h1>
 
           <Intro />

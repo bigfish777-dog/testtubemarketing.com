@@ -257,6 +257,12 @@
   margin-bottom: 0;
 }
 
+/* Bold inside the dark hero intro: full-strength paper, not the ink colour
+   strong picks up elsewhere. */
+.intro strong {
+  color: rgb(247, 243, 236);
+}
+
 /* A later name drop, sitting under a section heading. */
 .dropLine {
   margin: clamp(0.6rem, 1.8vh, 1rem) 0 0;
@@ -992,8 +998,8 @@
 /* Fish's picked headline is three sentences; at full display size it ran to
    six lines, so this page sets it a step down with a wider measure. */
 .heroLong {
-  font-size: clamp(34px, 5.4vw, 68px);
-  max-width: 21ch;
+  font-size: clamp(28px, 3.9vw, 52px);
+  max-width: 30ch;
 }
 
 /* The two table shots as a pair: side by side from 700px, stacked below. */
