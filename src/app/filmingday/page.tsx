@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Caveat, Figtree } from "next/font/google";
 import { InterestForm } from "./interest-form";
 import { ReelRing } from "./reel-ring";
+import { rich } from "./rich";
 import { hero, sheet, why, how, invest, unknowns, form, foot } from "./content";
 import s from "./zine.module.css";
 
@@ -10,7 +11,7 @@ import s from "./zine.module.css";
 // tone-on-tone pastel blocks. The ring sits in the hero on a pink panel, its
 // clips framed as polaroids with the business names handwritten underneath.
 
-const body = Figtree({ subsets: ["latin"], variable: "--v3-body", display: "swap" });
+const body = Figtree({ subsets: ["latin"], style: ["normal", "italic"], variable: "--v3-body", display: "swap" });
 const hand = Caveat({ subsets: ["latin"], variable: "--v3-hand", display: "swap" });
 
 export const metadata: Metadata = {
@@ -52,7 +53,7 @@ export default function FilmingDayV3() {
             {hero.h1Lead} <span className={s.swash}>{hero.h1Accent}</span>
           </h1>
           <div className={s.heroCopy}>
-            <p className={s.sub}>{hero.sub}</p>
+            <p className={s.sub}>{rich(hero.sub)}</p>
             <a href="#interested" className={s.cta}>
               {hero.cta}
             </a>
@@ -68,10 +69,12 @@ export default function FilmingDayV3() {
           <div className={s.letter}>
             <h2 className={s.h2}>{why.h2}</h2>
             {why.paras.map((p) => (
-              <p key={p}>{p}</p>
+              <p key={p}>{rich(p)}</p>
             ))}
             <p className={s.sign}>
-              <span className={s.signName}>{why.sign}</span>
+              {/* Fish's handwritten sign-off, the same mark as the broadcast emails */}
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img className={s.signImg} src="/assets/filmingday/signoff-fish.png" width={272} height={184} alt={why.sign} />
               <span className={s.signRole}>{why.signRole}</span>
             </p>
           </div>
@@ -114,7 +117,7 @@ export default function FilmingDayV3() {
                 </span>
                 <p className={s.when}>{st.when}</p>
                 <h3 className={s.h3}>{st.title}</h3>
-                <p className={s.stepText}>{st.text}</p>
+                <p className={s.stepText}>{rich(st.text)}</p>
               </li>
             ))}
           </ol>
@@ -126,7 +129,7 @@ export default function FilmingDayV3() {
               <h2 className={s.h2}>{invest.h2}</h2>
               <p className={s.lead}>{invest.intro}</p>
               {invest.paras.map((p) => (
-                <p key={p}>{p}</p>
+                <p key={p}>{rich(p)}</p>
               ))}
             </div>
             <div className={s.investSide}>
@@ -141,9 +144,9 @@ export default function FilmingDayV3() {
             </div>
             <p className={s.policy}>
               <span>{invest.policyLead}</span>
-              <span className={s.badge}>
-                <span>&ldquo;{invest.policyQuote}&rdquo;</span>
-              </span>
+              {/* Rubber-stamp badge (Higgsfield, Fish picked option A, 8 Dec 2026) */}
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img className={s.stamp} src="/assets/filmingday/no-dickhead-stamp.png" width={435} height={440} alt={`"${invest.policyQuote}"`} />
               <span>{invest.policyTail}</span>
             </p>
           </div>
@@ -167,7 +170,7 @@ export default function FilmingDayV3() {
           <div className={`${s.block} ${s.formBlock}`}>
             <div className={s.formIntro}>
               <h2 className={`${s.h2} ${s.formH2}`}>{form.h2}</h2>
-              <p>{form.intro}</p>
+              <p>{rich(form.intro)}</p>
             </div>
             <InterestForm skin={s} button={s.submit} />
           </div>
