@@ -25,7 +25,8 @@ import {
  *     unprompted lines are all VERBATIM from a6d4dd2 via src/content/proof.ts.
  *     Real people, real numbers, real attributions. Never edited.
  *   - Both founder bios are Fish's, verbatim.
- *   - The personalised opener and section framing are Claude's draft.
+ *   - The personalised opener and section framing were Claude's, APPROVED BY
+ *     FISH 2026-12-09 ("Ship them as they are"); treat as his copy now.
  *
  * The award line claims the Midlands StartUp Awards 2026 win, confirmed by Fish
  * 2026-09-15 and signed off in that wording. An earlier note here called it a

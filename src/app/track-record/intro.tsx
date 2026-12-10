@@ -116,7 +116,7 @@ export function Intro() {
   );
 }
 
-/* Second drop, above the testimonials. DRAFT. */
+/* Second drop, above the testimonials. Approved by Fish 2026-12-09. */
 export function StatementsLine() {
   const visitor = useVisitor();
   const shape = visitor.ready ? shapeOf(visitor) : "neither";
@@ -129,7 +129,7 @@ export function StatementsLine() {
   return <p className={styles.dropLine}>{line}</p>;
 }
 
-/* Third drop, on the closing ask. DRAFT. */
+/* Third drop, on the closing ask. Approved by Fish 2026-12-09. */
 export function CtaLine() {
   const visitor = useVisitor();
   const shape = visitor.ready ? shapeOf(visitor) : "neither";

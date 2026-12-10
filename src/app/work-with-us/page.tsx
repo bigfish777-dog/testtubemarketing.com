@@ -26,7 +26,8 @@ import { WaitlistForm } from "./waitlist-form";
  *   - "Busy quarter, bigger invoice..." is carried from his earlier copy.
  *   - Every price is verbatim from src/content/proof.ts, confirmed by Fish
  *     2026-12-09. There is no full-day figure and one must never be invented.
- *   - Everything else on this page is CLAUDE'S DRAFT for Fish to amend.
+ *   - Everything else on this page was Claude's, APPROVED BY FISH 2026-12-10
+ *     ("Rest of the copy is fine"); treat as his copy now.
  */
 
 export const metadata: Metadata = {
@@ -67,7 +68,8 @@ export default function Page() {
 
       <main>
         {/* ---------- how we work ---------- */}
-        {/* DRAFT COPY - Claude's, from the old page's ideas in plainer words. */}
+        {/* Prose: FISH'S COPY, verbatim, 2026-12-10. The h2 and the two lists
+            below were Claude's, approved by Fish 2026-12-10. */}
         <section className={styles.band} aria-labelledby="how-h">
           <div className={styles.container}>
             <p className={styles.sys}>
@@ -79,24 +81,36 @@ export default function Page() {
 
             <div className={styles.prose}>
               <p>
-                Most agencies charge one big monthly fee with everything bundled
-                in. That&apos;s fine in a busy month. But in the quiet ones, when
-                you&apos;re on holiday or between launches, the invoice stays the
-                same, and it feels like a lot of money for not much.
+                Most agencies charge a whopping big monthly fee with everything
+                built in. We used to do the same, and it was lovely in a busy
+                month. But when things are quiet or you&apos;re on holiday, or
+                between launches, it can feel like you&apos;re paying a lot of
+                money for not much &lsquo;stuff&rsquo;.
               </p>
               <p>
-                <strong className={styles.askBold}>So we split it in two.</strong>
+                <strong className={styles.askBold}>
+                  So we decided to do things a little differently.
+                </strong>
               </p>
               <p>
-                The monthly fee is for us: our time, our thinking, and a plan
-                we&apos;re accountable for. The work itself is quoted separately,
-                when you need it. Busy quarter, bigger invoice, lots shipped. Slow
-                month, small invoice, and nobody pretending otherwise.
+                Our retainer now covers getting us in your business - our time,
+                our thinking, and a plan that we&apos;re accountable for.
               </p>
               <p>
-                And because we&apos;re already on the inside, you never have to
-                brief us. We&apos;re in the planning, we know the numbers, and we
-                know what&apos;s coming next quarter.
+                But the &lsquo;deliverables&rsquo; or work we do is quoted and
+                billed separately, if and when you need it.
+              </p>
+              <p>
+                <em>
+                  Busy quarter, bigger invoices, lots of stuff out the door.
+                  Slow month, small invoice, and no questioning what you&apos;ve
+                  actually paid for.
+                </em>
+              </p>
+              <p>
+                It gives you the flexibility to have us take care of the
+                projects you want done, but also have us work with your existing
+                team where that makes more sense.
               </p>
             </div>
 

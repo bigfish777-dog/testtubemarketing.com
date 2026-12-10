@@ -7,8 +7,9 @@ import styles from "@/styles/path.module.css";
 /*
  * The waitlist. Fish 2026-12-09: the form emails him and Ad, nothing is
  * stored (same setup as the filming day form). Name and company are filled
- * in from the terminal if the visitor gave them. DRAFT field labels and
- * messages, Claude's.
+ * in from the terminal if the visitor gave them. Field labels and messages
+ * were Claude's, APPROVED BY FISH 2026-12-10 ("Rest of the copy is fine");
+ * treat as his copy now.
  */
 
 type State =
