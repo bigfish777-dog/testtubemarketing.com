@@ -3,6 +3,11 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   async redirects() {
     return [
+      // The terminal was built at /next and became the homepage 2026-12-08.
+      // Temporary, so the path stays free to reuse.
+      { source: "/next", destination: "/", permanent: false },
+      // Renamed 2026-12-09 (Fish: "Marketing Leadership... sounds like a rubbish name").
+      { source: "/marketing-leadership", destination: "/work-with-us", permanent: true },
       // Zoom room links for Fish and Adam. These replace the Bitly shortlinks
       // rather than forwarding to them, so this file is now the single place a
       // room gets repointed: changing one is an edit here, a PR and a deploy.
