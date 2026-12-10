@@ -1,16 +1,22 @@
+"use client";
+
+import { useVisitor } from "@/personalisation/use-visitor";
 import styles from "@/styles/path.module.css";
 
 /*
  * FISH'S COPY, verbatim, sent 2026-12-10 as his amends to Claude's draft.
- * Do not reword. The same words show for every visitor: the earlier
- * name/company openers were Claude's and Fish's text replaced them.
+ * Do not reword. The one addition, Fish's pick the same day: the visitor's
+ * name after "your marketing" when they gave one in the terminal.
  */
 
 export function Intro() {
+  const visitor = useVisitor();
+  const name = visitor.ready ? visitor.name.trim() : "";
   return (
     <div className={styles.intro}>
       <p>
-        So you need someone to run your marketing. Well, you&apos;ve landed in
+        So you need someone to run your marketing{name ? `, ${name}` : ""}.
+        Well, you&apos;ve landed in
         the right place, because that&apos;s what we do for a select number of
         businesses.
       </p>
