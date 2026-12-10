@@ -66,8 +66,6 @@
     "sending"
   ],
   "src/app/filmingday/page.tsx": [
-    "&ldquo;",
-    "&rdquo;",
     "Test Tube Marketing",
     "Test Tube Marketing home",
     "The day at a glance"
@@ -76,6 +74,7 @@
     "Pause",
     "Play"
   ],
+  "src/app/filmingday/rich.tsx": [],
   "src/app/layout.tsx": [],
   "src/app/page.tsx": [],
   "src/app/privacy/page.tsx": [

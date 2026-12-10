@@ -34,8 +34,6 @@ export const metadata: Metadata = {
   title: "Work with us - Test Tube Marketing",
   description:
     "No silver bullets. No big promises that never get met. Just your marketing taken care of for you, and clear communication so you always know what's happening.",
-  // Out of the index until launch, same as the other path pages.
-  robots: { index: false, follow: false },
 };
 
 export default function Page() {

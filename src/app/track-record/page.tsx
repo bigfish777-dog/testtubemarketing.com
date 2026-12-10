@@ -39,7 +39,6 @@ export const metadata: Metadata = {
   title: "Our Record - Test Tube Marketing",
   description:
     "A sample of just a handful of our engagements, across 153+ campaigns we've run since 2014. Real businesses, real numbers, real outcomes.",
-  robots: { index: false, follow: false },
 };
 
 export default function Page() {

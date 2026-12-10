@@ -27,8 +27,6 @@ export const metadata: Metadata = {
   title: "Speaking - Test Tube Marketing",
   description:
     "We're often invited to speak at events, both in the UK and abroad, and share what's working right now in the world of marketing and AI.",
-  // Stays out of the index until Fish's real copy lands.
-  robots: { index: false, follow: false },
 };
 
 export default function Page() {
